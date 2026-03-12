@@ -1,0 +1,4 @@
+node_modules/
+database/furniture.db
+database/furniture.db-shm
+database/furniture.db-wal
